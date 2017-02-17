@@ -13,7 +13,7 @@ These Mappers is used internally by `spwrap` to provide the final result for you
 @StoredProc("proc_list_all_customers_with_birhtdate_before")
 List<Customer> listCustomersWithBirthDateBefore(@Param(java.sql.Types.DATE) birthDate);
 ```
-In the above code snippet, suppose we have the stored procedure `proc_list_all_customers_with_birhtdate_before` that takes 1 input parameter and return a result set as a result of some executing select query like:
+In the above code snippet, suppose we have the stored procedure `proc_list_all_customers_with_birhtdate_before` that takes 1 input parameter and return a result set as a result of executing a select query like:
 
 ```sql
 select id, firstName, lastName from customers where ....
@@ -116,4 +116,20 @@ public Customer map(Result<?> result) {
 
 >**NOTE** A no-args constructor should be exists on the Mapping class.
 
+`Result` class is just a wrapper around `CallableStatement` or `ResultSet` that its main purpose is to wrap the *checked* `SQLException` into the runtime `CallException`.    
+
+You can always access the underlying `CallableStatement` or `ResultSet` object using:
+```java
+if (result.isResultSet()){
+    java.sql.ResultSet rs = ((ResultSet)result.wrappedObject());
+    // access data from rs
+}
+
+if (result.isCallableStatement()){
+    java.sql.CallableStatement cstmt = ((CallableStatement)result.wrappedObject());
+    // access data from cstmt
+}
+```
+
+>**NOTE**: when you access output parameters from `CallableStatement`, you will need to use the index of the output parameter in regard to the whole parameters (input and output), for example you have 3 IN and 3 out, so the first out param will be of index `4`, not this is not the case if you access the parameter using the `Result` wrapper, the first output parameter is of index `1`.
 
