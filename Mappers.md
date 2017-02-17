@@ -152,18 +152,29 @@ And the precedence is always for the Mapper class that provided in the `@Mapper`
 and you have these 2 DAO methods to call the stored procedures:
 
 ```java
-Customer getFirstNameBirthDateAndAgeBy(@Param(BIGINT) custId);
+Customer getFirstNameBirthDateAndAgeBy(@Param(BIGINT) Long custId);
 
-Customer getAgeAndLastNameBy(@Param(BIGINT) custId);
+Customer getAgeAndLastNameBy(@Param(BIGINT) Long custId);
 ```
 
 In such case, the customer object cannot be used as a Mapper for both Stored procedure, so you can use it as a Mapper for one, and override it with `@Mapper` annotation with a Custom mapper for the other like this:
 
 ```java
-Customer getFirstNameBirthDateAndAgeBy(@Param(BIGINT) custId);
+Customer getFirstNameBirthDateAndAgeBy(@Param(BIGINT) Long custId);
 
 @Mapper(CustomerCustomMapper1.class)
-Customer getAgeAndLastNameBy(@Param(BIGINT) custId);
+Customer getAgeAndLastNameBy(@Param(BIGINT) Long custId);
 ```
 
-@Mapper(classes)
+>**NOTE**: the @Mapper annotation can take up to 2 Mapper classes one of each Type (`ResultSetMapper` and `TypedOutputParamMapper`, in other words, any DAO method can return up to 1 result set and 1 list of output parameters. and if a DAO method returned both in one call, then the return type should be `Tuple`.
+Example:
+
+```java
+@Mapper({CustomerResultSetMapper.class, OrderParamMapper.class})
+Tuple<Customer, Order> getAllCustomersAndOrderby(@Param(Types.BIGINT) Long orderId);
+
+Tuple<Customer, Order> t = getAllCustomersAndOrderby(100l);
+List<Customer> customerList = t.list();
+Order order = t.object();
+```
+
