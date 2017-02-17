@@ -2,9 +2,9 @@ However `spwrap` is very simple, yet it is very important to understand Mappers 
 
 Mapper is a class that implements one of type interfaces `ResultSetMapper` and `TypedOutputParamMapper`.
 
-The first interface `ResultSetMapper` you will have to implement to return ResultSet from your stored procedure.
+* The first interface `ResultSetMapper` you will have to implement to return ResultSet from your stored procedure.
 
-The second interface `TypedOutputParamMapper` you will have to implement to return registered output parameters from your stored procedure.
+* The second interface `TypedOutputParamMapper` you will have to implement to return registered output parameters from your stored procedure.
 
 These Mappers is used internally by `spwrap` to provide the final result for you:
 
