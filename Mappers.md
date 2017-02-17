@@ -114,3 +114,6 @@ public Customer map(Result<?> result) {
 
 >**NOTE** the map method of `ResultSetMapper` need to return a new Object each time it is invoked.
 
+>**NOTE** A no-args constructor should be exists on the Mapping class.
+
+
