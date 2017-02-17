@@ -133,3 +133,37 @@ if (result.isCallableStatement()){
 
 >**NOTE**: when you access output parameters from `CallableStatement`, you will need to use the index of the output parameter in regard to the whole parameters (input and output), for example you have 3 IN and 3 out, so the first out param will be of index `4`, not this is not the case if you access the parameter using the `Result` wrapper, the first output parameter is of index `1`.
 
+As said before, the DAO method can point to the Mapper class into two ways
+
+* the Mapper class is the same class that is returned from the DAO method.
+```java
+@StoredProc("some_stored_proc")
+MapperClass getSomeData();
+```
+* the Mapper class is annotating the DAO method using `@Mapper` annotation.
+```java
+@Mapper(ReturnObject.class)
+@StoredProc("some_stored_proc")
+ReturnObject getSomeData();
+```
+
+And the precedence is always for the Mapper class that provided in the `@Mapper` annotation. in other words, if you have 2 stored procedures that return customer information but in different order, for example first Stored procedure returns `firstName`, `birthDate`, `age`, and the second Stored procedure returns just `age`, `lastName`
+
+and you have these 2 DAO methods to call the stored procedures:
+
+```java
+Customer getFirstNameBirthDateAndAgeBy(@Param(BIGINT) custId);
+
+Customer getAgeAndLastNameBy(@Param(BIGINT) custId);
+```
+
+In such case, the customer object cannot be used as a Mapper for both Stored procedure, so you can use it as a Mapper for one, and override it with `@Mapper` annotation with a Custom mapper for the other like this:
+
+```java
+Customer getFirstNameBirthDateAndAgeBy(@Param(BIGINT) custId);
+
+@Mapper(CustomerCustomMapper1.class)
+Customer getAgeAndLastNameBy(@Param(BIGINT) custId);
+```
+
+@Mapper(classes)
