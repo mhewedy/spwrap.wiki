@@ -50,7 +50,7 @@ To avoid such Exception, your `Customer` class need to implement `TypedOutputPar
 
 ```java
 
-public class CustomerMapper implements TypedOutputParamMapper<Customer> {
+public class Customer implements TypedOutputParamMapper<Customer> {
 
 	private Integer id;
 	private String firstName, lastName;
