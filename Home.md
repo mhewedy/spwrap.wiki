@@ -1,1 +1,4 @@
 Welcome to the spwrap wiki!
+
+
+* [spwrap configurations](https://github.com/mhewedy/spwrap/wiki/spwrap-configurations)
