@@ -1,14 +1,20 @@
-`spwrap` configurations are read from System properties using `System.getProperty(String, String)` method.
+You can configure `spwrap` when creating an instance of the `DAO` class by passing an instance of `Config` class to the `DAO.Builder` class.
+
+```java
+DAO dao = new DAO.Builder(dataSource)
+	.config(new Config().useStatusFields(false))
+	.build();
+```
 
 List of properties:
 
-* `spwarp.use_status_fields`    
+* `useStatusFields`    
 >**Default value**: `true`    
->**Description**: Every Stored procedure that is being invoked by `spwrap` by default should have the most last parameters as output parameters of type `SMALLINT` and `VARCHAR` to represent the stored procedure status code and message respectively.
-However you might not to use this way of returning execution status of your stored procedure, so to turn this feature of set this property to `false`.
+>**Description**: Every Stored procedure that is being invoked by `spwrap` by default need to have the last 2 parameters as output parameters of type `SMALLINT` and `VARCHAR` to represent the stored procedure status code and message respectively.
+You can turn this feature off by setting this property value to `false`.
 
-* `spwarp.success_code`    
+* `successCode`    
 > **Default value**: `0`    
-> **Description**:  As mentioned in the description of `spwarp.use_status_fields`, that every stored procedure _by default_ need to provide 2 additional output parameters at the last of parameter list to represent stored procedure execution status code and optional message. by default the `code` `0` means success, so if your stored procedure returns values other than `0`, then a CallException will be thrown by `spwrap`, however if you just want to change the success value, then use this property `spwarp.success_code`.
+> **Description**:  As mentioned in the description of `useStatusFields`, that every stored procedure _by default_ need to provide 2 additional output parameters at the last of parameter list to represent stored procedure status code and optional message. by default the `code` `0` means success, so if your stored procedure returns values other than `0`, then a `CallException` will be thrown by `spwrap`, however if you just want to change the success value, then use this property `successCode`.
 
 
