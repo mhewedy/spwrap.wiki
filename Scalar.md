@@ -6,8 +6,8 @@ This case is when your stored procedure returns one and only one **output parame
 
 see this example
 ```sql
-CREATE PROCEDURE my_create_cust_sp(firstname VARCHAR(50), lastname VARCHAR(50), OUT custId INT, 
-		OUT code SMALLINT, OUT msg VARCHAR(50))
+CREATE PROCEDURE my_create_cust_sp(firstname VARCHAR(50), lastname VARCHAR(50), 
+                OUT custId INT, OUT code SMALLINT, OUT msg VARCHAR(50))
    	MODIFIES SQL DATA DYNAMIC RESULT SETS 1
    	BEGIN ATOMIC
     	INSERT INTO CUSTOMERS VALUES (DEFAULT, firstname, lastname);
