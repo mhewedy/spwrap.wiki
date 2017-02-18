@@ -2,7 +2,7 @@ We have learned that, mostly all you need to do is to create a DAO interface and
 
 However, in one case you don't need to provide a Mapper at all. (other case is when your Stored procedure returns no result of course).
 
-This case is when your stored procedure returns one and only one output parameter with no result set at all, in this case `spwrap` will do the mapping for you.
+This case is when your stored procedure returns one and only one **output parameter** with **no result** set at all, in this case `spwrap` will do the mapping for you.
 
 see this example
 ```sql
