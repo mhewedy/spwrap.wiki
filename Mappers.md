@@ -177,4 +177,4 @@ Tuple<Customer, Order> t = getAllCustomersAndOrderby(100l);
 List<Customer> customerList = t.list();
 Order order = t.object();
 ```
-
+>**NOTE**: If your stored procedure returns a single output parameter with no result set, then you can use the `@Scalar` annotation and you will not need to provide a Mapper class yourself, the mapping will done for you. [read more about Scalar annotation](https://github.com/mhewedy/spwrap/wiki/Scalar).
