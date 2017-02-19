@@ -1,4 +1,4 @@
-`spwrap` provides an alternate interface to be using when calling Stored Procedure:
+`spwrap` provides an alternate interface (other than the one show in the [README](https://github.com/mhewedy/spwrap/blob/master/README.md) which using `DAO` class ) to be using when calling Stored Procedure:
 
 Example:
 ```java
