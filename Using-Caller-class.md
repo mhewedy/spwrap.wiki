@@ -28,4 +28,8 @@ public final <T> T call(String procName, List<Param> inParams, List<ParamType> o
 public final <T, U> Tuple<T, U> call(String procName, List<Param> inParams, List<ParamType> outParamsTypes, OutputParamMapper<U> paramMapper, ResultSetMapper<T> rsMapper) 
 ```
 
-Note the `Caller` class is used by the `DAO` class to call the stored procedures.
+>***NOTE**: The `Caller` class is used by the `DAO` class to call the stored procedures.
+
+>**NOTE**: `OutputParamMapper` is a super class of `TypedOutputParamMapper` is is has one method `map`.
+
+>**NOTE**: All [mapping](https://github.com/mhewedy/spwrap/wiki/Mappers) and [configurations](https://github.com/mhewedy/spwrap/wiki/spwrap-configurations) information is the same in the case of using `Caller` as in using `DAO`
