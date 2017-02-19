@@ -28,7 +28,7 @@ public final <T> T call(String procName, List<Param> inParams, List<ParamType> o
 public final <T, U> Tuple<T, U> call(String procName, List<Param> inParams, List<ParamType> outParamsTypes, OutputParamMapper<U> paramMapper, ResultSetMapper<T> rsMapper) 
 ```
 
->***NOTE**: The `Caller` class is used by the `DAO` class to call the stored procedures.
+>**NOTE**: The `Caller` class is used by the `DAO` class to call the stored procedures.
 
 >**NOTE**: `OutputParamMapper` is a super class of `TypedOutputParamMapper` is is has one method `map`.
 
