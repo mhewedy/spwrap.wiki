@@ -12,7 +12,7 @@ List of properties:
 >**Default value**: `true`    
 >**Description**: Every Stored procedure that is being invoked by `spwrap` by default need to have the last 2 parameters as output parameters of type `SMALLINT` and `VARCHAR` to represent the stored procedure status code and message respectively.
 You can turn this feature off by setting this property value to `false`.
-(You never deal with these two parameters when implementing `TypedOutparamMapper`).
+(You never deal with these two parameters when implementing `TypedOutputParamMapper`).
 
 * `successCode`    
 > **Default value**: `0`    
