@@ -1,0 +1,1 @@
+Like [stored-procedure-proxy](https://github.com/marschall/stored-procedure-proxy/wiki/Transactions), `spwrap` provides no support for transactions, however it should not be that hard to do a simple implementation, but if transaction should be done, it is better to be DB-Level in the stored procedure code itself.
