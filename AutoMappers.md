@@ -38,6 +38,7 @@ And you can define your DAO method like:
 @StoredProc("list_customers")
 List<Customer> listCustomers3();
 ```
+see the full [demo application](https://github.com/mhewedy/spwrapdemo-automapper)
 
 >**NOTE**: This code will throws `CallException` if `spwrap` couldn't find either `spring-jdbc` or `commons-dbutils` on classpath
 
