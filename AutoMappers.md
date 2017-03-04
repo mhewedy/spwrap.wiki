@@ -1,4 +1,4 @@
-`spwrap` is not a mapping literary, it allow you to easily and simply call stored procedures but delegates the mapping the result set and output parameters to you.
+`spwrap` is not a mapping library, it allow you to easily and simply call stored procedures but delegates the mapping the result set and output parameters to you.
 
 `spring-jdbc` and apache `commons-dbutil` provides mapping result sets into custom domain object. 
 `spwrap` depends on either of these libraries to provide auto-mapping for the result set (*output parameters are not supported*).
