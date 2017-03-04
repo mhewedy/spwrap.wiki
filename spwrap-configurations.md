@@ -2,7 +2,9 @@ You can configure `spwrap` when creating an instance of the `DAO` class by passi
 
 ```java
 DAO dao = new DAO.Builder(dataSource)
-	.config(new Config().useStatusFields(false))
+	.config(new Config().useStatusFields(false)
+         // other configurations here
+         )
 	.build();
 ```
 
