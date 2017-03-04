@@ -1,6 +1,6 @@
 Welcome to the spwrap wiki!
 
-* [the README page] (https://github.com/mhewedy/spwrap/blob/master/README.md)
+* [README.md] (https://github.com/mhewedy/spwrap/blob/master/README.md)
 * [spwrap configurations](https://github.com/mhewedy/spwrap/wiki/spwrap-configurations)
 * [Mappers] (https://github.com/mhewedy/spwrap/wiki/Mappers)
 * [Scalar] (https://github.com/mhewedy/spwrap/wiki/Scalar)
