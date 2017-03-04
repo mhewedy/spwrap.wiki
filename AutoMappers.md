@@ -1,9 +1,9 @@
 `spwrap` is not a mapping library, it allow you to easily and simply call stored procedures but delegates the mapping the result set and output parameters to you.
 
 `spring-jdbc` and apache `commons-dbutil` provides mapping result sets into custom domain object. 
-`spwrap` depends on either of these libraries to provide auto-mapping for the result set (*output parameters are not supported*).
+`spwrap` can depend on either of these libraries to provide auto-mapping for the result set (*output parameters are not supported*).
 
-So, if your project `classpath` has either of these libraries (precedence for `spring-jdbc`), so you can use the annotation `@AutoMapper` that will delegate the mapping to either `spring-jdbc` or `commons-dbutil`
+So, if your project `classpath` has either of these libraries (precedence is for `spring-jdbc` if both are on the  classpath), so you can use the annotation `@AutoMapper` that will delegate the mapping to one of them.
 
 Example:
 
