@@ -1,4 +1,4 @@
-> The idea is mainly from `stored-procedure-proxy` framework here: https://github.com/marschall/stored-procedure-proxy/wiki/Object-Lifetime
+> The page idea is mainly from `stored-procedure-proxy` framework here: https://github.com/marschall/stored-procedure-proxy/wiki/Object-Lifetime
 
 When use with spring and other DI frameworks, it is suggested to **cache** the DAO interfaces, for example in Spring boot, register the DAO interface as a `Spring Bean`. 
 
