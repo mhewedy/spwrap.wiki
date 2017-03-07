@@ -1,6 +1,6 @@
 `JDBC` API interfaces (`Connection`, `Statement` and `ResultSet`) can be configured via JDBC API.
 
-However `spwrap` exposes 2 of these interfaces (`Statement` and `ResultSet`), it is more convenient to set these configurations from one easy-to-access place.
+However `spwrap` exposes 2 of these interfaces (`Statement` and `ResultSet`), it is more convenient to set these configurations from one easy-to-access single place.
 
 These configurations include:
 * Connection:
