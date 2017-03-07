@@ -32,4 +32,4 @@ public final <T, U> Tuple<T, U> call(String procName, List<Param> inParams, List
 
 >**NOTE**: `OutputParamMapper` is a super class of `TypedOutputParamMapper` is is has one method `map`.
 
->**NOTE**: All [mapping](https://github.com/mhewedy/spwrap/wiki/Mappers) and [configurations](https://github.com/mhewedy/spwrap/wiki/spwrap-configurations) information is the same in the case of using `Caller` as in using `DAO`
+>**NOTE**: All [mapping](https://github.com/mhewedy/spwrap/wiki/Mappers) and [configurations](https://github.com/mhewedy/spwrap/wiki/Configurations) information is the same in the case of using `Caller` as in using `DAO`
