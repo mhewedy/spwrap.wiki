@@ -23,3 +23,41 @@ These configurations include:
  1. [Fetch Direction](https://docs.oracle.com/javase/8/docs/api/java/sql/ResultSet.html#setFetchDirection-int-)
  2. [Fetch Size](https://docs.oracle.com/javase/8/docs/api/java/sql/ResultSet.html#setFetchSize-int-)
 
+The configuration done via group on the stored procedure method in the DAO interface, Examples:
+
+```java
+@Statement(queryTimeout = 1)
+@StoredProc
+List<Customer> listCustomers();
+```
+
+
+```java
+@Statement(queryTimeout = 1, fetchSize = 10)
+@Connection(transactionIsolation = SERIALIZABLE)
+@StoredProc
+List<Customer> listCustomers();
+```
+
+
+```java
+@Props(connection = @Connection(transactionIsolation = SERIALIZABLE),
+       statement = @Statement(queryTimeout = 1, fetchSize = 10))
+@StoredProc
+List<Customer> listCustomers();
+```
+
+
+```java
+@ResultSet(fetchSize = 200)
+@StoredProc
+List<Customer> listCustomers();
+```
+
+```java
+@Props(connection = @Connection(transactionIsolation = SERIALIZABLE),
+       statement = @Statement(queryTimeout = 1, maxRows = 10),
+       resultSet = @ResultSet(fetchSize = Integer.MIN_VALUE))
+@StoredProc
+List<Customer> listCustomers();
+```
