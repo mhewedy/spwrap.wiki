@@ -1,6 +1,6 @@
 `spwrap` is not a mapping library, it allow you to easily and simply call stored procedures but delegates mapping the result set and output parameters to you.
 
-`spring-jdbc` and apache `commons-dbutil` provides auto-mapping result sets into custom domain object. 
+Spring frameworks `spring-jdbc` module and Apache `commons-dbutil` provides auto-mapping for result sets into custom domain object.    
 `spwrap` can depend on either of these libraries to provide auto-mapping for the result set (*output parameters are not supported*).
 
 So, if your project `classpath` has either of these libraries (precedence for `spring-jdbc` if both are on the  classpath), so you can use the annotation `@AutoMapper` that will delegate the mapping to one of them.
@@ -46,4 +46,7 @@ see the full [demo application](https://github.com/mhewedy/spwrapdemo-automapper
 
 >**NOTE**: `@AutoMapper`s cannot mixed with regular `@Mapper`s or `@Scalar`s, in fact the three cannot mixed with each other.
 
-Remember, it is always better to use your [custom Mappers](https://github.com/mhewedy/spwrap/wiki/Mappers) for better performance and more control.
+In case of `spring-jdbc`, `spwrap` uses `BeanPropertyRowMapper` to map multi-column result sets, and `SingleColumnRowMapper` to map single-column result sets.    
+And in case of `commons-dbutils`, `spwrap` uses `GenerousBeanProcessor` to map to map multi-column result sets, and just uses `rs.getObject(1)` to map single-column result sets.
+
+Remember, [custom Mappers](https://github.com/mhewedy/spwrap/wiki/Mappers) gives you better performance and more control.
