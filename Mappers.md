@@ -19,7 +19,7 @@ In the above code snippet, suppose we have the stored procedure `proc_list_all_c
 select id, firstName, lastName from customers where ....
 ```
 
->**NOTE**: All stored procedures by default need to return 2 additional output parameters for result code and message, however you can override such behaviour using Configurations read more [on configurations wiki page](https://github.com/mhewedy/spwrap/wiki/spwrap-configurations)
+>**NOTE**: All stored procedures by default need to return 2 additional output parameters for result code and message, however you can override such behaviour using Configurations read more [on configurations wiki page](https://github.com/mhewedy/spwrap/wiki/Configurations)
 
 In this case, the CustomerMapper need to implement `ResultSetMapper` and provide the mapping by implementing the map method:
 
