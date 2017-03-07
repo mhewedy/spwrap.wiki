@@ -17,7 +17,7 @@ CREATE PROCEDURE my_create_cust_sp(firstname VARCHAR(50), lastname VARCHAR(50),
 ;;
 ```
 
->**NOTE** [The default behaviour](https://github.com/mhewedy/spwrap/wiki/spwrap-configurations) is that every stored procedure need to have 2 output params as last 2 parameters in the stored procedure, and these two parameters doesn't appear to the user at all, and even this feature can turned off [see configurations wiki page](https://github.com/mhewedy/spwrap/wiki/spwrap-configurations).
+>**NOTE** [The default behaviour](https://github.com/mhewedy/spwrap/wiki/Configurations) is that every stored procedure need to have 2 output params as last 2 parameters in the stored procedure, and these two parameters doesn't appear to the user at all, and even this feature can turned off [see configurations wiki page](https://github.com/mhewedy/spwrap/wiki/spwrap-configurations).
 
 And the java DAO method looks like:
 
