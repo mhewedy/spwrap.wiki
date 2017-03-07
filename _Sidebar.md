@@ -4,7 +4,7 @@
  * [Scalars](Scalar)
  * [AutoMappers](https://github.com/mhewedy/spwrap/wiki/AutoMappers)
 * [Using with Spring Boot and other DI](https://github.com/mhewedy/spwrap/wiki/Using-with-Spring-Boot-and-other-DI)
-* [Configurations] (https://github.com/mhewedy/spwrap/wiki/spwrap-configurations)
+* [Configurations] (https://github.com/mhewedy/spwrap/wiki/Configurations)
 * [Caller Interface](https://github.com/mhewedy/spwrap/wiki/Using-Caller-class)
 * [Connection Pooling] (https://github.com/mhewedy/spwrap/wiki/Connection-Pooling)
 * [Thread Safety](https://github.com/mhewedy/spwrap/wiki/Thread-Safety)
