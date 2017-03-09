@@ -1,3 +1,5 @@
+>*NOTE*: This feature is WIP
+
 `JDBC` API Objects (`Connection`, `Statement` and `ResultSet`) can be configured via JDBC API.
 
 However `spwrap` exposes 2 of these Objects (`Statement` and `ResultSet`), it is more convenient to set these configurations from one easy-to-access single place.
