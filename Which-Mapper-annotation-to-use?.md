@@ -15,6 +15,6 @@ So, my advice is; If Your stored procedure returns:
 * Both output parameters and result set, then use `@Mapper`.
 * a List of output parameters without a result set, then use `@Mapper`.
 * a Single output Parameter without a result set, then use `@Scalar`.
-* a Result Set without output parameters of more than 1 column, then use `@Mapper`.
-* a Result set of 1 Column and you do *NOT* have `spring-jdbc` or `commons-dbutil` on you `classpath`, then use `@Mapper`.
-* a Result set of 1 Column and either `spring-jdbc` or `commons-dbutil` on you `classpath`, then use `@AutoMapper`.
+* a Result Set of more than 1 column without output parameters, then use `@Mapper`.
+* a Result set of 1 Column without output paraneters and you do *NOT* have `spring-jdbc` or `commons-dbutil` on you `classpath`, then use `@Mapper`.
+* a Result set of 1 Column without output parameters and either `spring-jdbc` or `commons-dbutil` on you `classpath`, then use `@AutoMapper`.
