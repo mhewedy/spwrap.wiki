@@ -51,7 +51,7 @@ And in case of `commons-dbutils`, `spwrap` uses `GenerousBeanProcessor` to map t
 
 Remember, [custom Mappers](https://github.com/mhewedy/spwrap/wiki/Mappers) gives you better performance and more control.
 
-### So, When to use `AutoMapper`s?
+### [So, When to use `AutoMapper`s?](https://github.com/mhewedy/spwrap/wiki/Which-Mapper-annotation-to-use%3F)
 
 I recommend using the `AutoMapper`s if you have a Result set of 1 column for example:
 ```java
