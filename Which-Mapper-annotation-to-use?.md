@@ -9,7 +9,7 @@ The point is, all of the 3 annotations allow creating and passing of objects tha
 `@Scalar` and `@AutoMapper`: create and pass the Mapper Object for you, and the difference between the both is `@Scalar` works only if you have Single output parameter, and @`AutoMapper` works if you have a ResultSet.    
 
 
->**NOTE**: You can use only one of the three annotation on a method, you cannot mix and match between them.
+>**NOTE**: You can use only one of the three annotation on a method, you cannot mix between them.
 
 So, my advice is; If Your stored procedure returns:
 * Both output parameters and result set, then use `@Mapper`.
