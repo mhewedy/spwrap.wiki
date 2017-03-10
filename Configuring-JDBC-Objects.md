@@ -29,7 +29,7 @@ List<Customer> listCustomers();
 
 
 ```java
-@Statement(queryTimeout = 1, fetchSize = 10)
+@Statement(queryTimeout = 1)
 @Connection(transactionIsolation = SERIALIZABLE)
 @StoredProc
 List<Customer> listCustomers();
@@ -38,7 +38,7 @@ List<Customer> listCustomers();
 
 ```java
 @Props(connection = @Connection(transactionIsolation = SERIALIZABLE),
-       statement = @Statement(queryTimeout = 1, fetchSize = 10))
+       statement = @Statement(queryTimeout = 1))
 @StoredProc
 List<Customer> listCustomers();
 ```
@@ -52,7 +52,7 @@ List<Customer> listCustomers();
 
 ```java
 @Props(connection = @Connection(transactionIsolation = SERIALIZABLE),
-       statement = @Statement(queryTimeout = 1, maxRows = 10),
+       statement = @Statement(queryTimeout = 1),
        resultSet = @ResultSet(fetchSize = Integer.MIN_VALUE))
 @StoredProc
 List<Customer> listCustomers();
