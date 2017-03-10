@@ -1,0 +1,17 @@
+`spwrap` come with 3 types of Mapper annotations [`@Mapper`](https://github.com/mhewedy/spwrap/wiki/Mappers), [`@Scalar`](https://github.com/mhewedy/spwrap/wiki/Scalar) and [`@AutoMapper`](https://github.com/mhewedy/spwrap/wiki/AutoMappers).
+
+All the mapping done in spwrap, done via the Mapper interfaces (`ResultSetMapper` and `TypedOutputParamMapper`). 
+
+The point is, all of the 3 annotations allow creating and passing of objects that implement the two Mapper interfaces.
+
+`@Mapper`: let you create the object and pass it for you.
+`@Scalar` and `@AutoMapper` create and pass the object for you, and the difference between the both is `@Scalar` works only if you have Single output parameter, and @`AutoMapper` works if you have a ResultSet.
+
+>**NOTE**: You can use one of the three annotation on a method, you cannot mix and match between them.
+
+So, my advice is; If Your stored procedure returns:
+* Both output parameters and result set, then use `@Mapper`.
+* a List of output parameters without a result set, then use `@Mapper`.
+* a Single output Parameter without a result set, then use `@Scalar`.
+* a Result Set without output parameters of more than 1 column, then use `@Mapper`.
+* a Result set of 1 Column and either `spring-jdbc` or `commons-dbutil` on you `classpath`, then use `@AutoMapper`.
