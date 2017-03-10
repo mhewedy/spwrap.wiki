@@ -3,14 +3,14 @@
 However `spwrap` exposes 2 of these Objects (`Statement` and `ResultSet`), it is more convenient to set these configurations from one easy-to-access single place.
 
 These configurations include:
-* Connection:
+* [Connection](https://github.com/mhewedy/spwrap/blob/master/src/main/java/spwrap/annotations/Props.java#L129):
  2. [Read Only](https://docs.oracle.com/javase/8/docs/api/java/sql/Connection.html#setReadOnly-boolean-)
  3. [Transaction Isolation](https://docs.oracle.com/javase/8/docs/api/java/sql/Connection.html#setTransactionIsolation-int-)
 
-* Statement:
+* [Statement](https://github.com/mhewedy/spwrap/blob/master/src/main/java/spwrap/annotations/Props.java#L137):
  6. [Query Timeout](https://docs.oracle.com/javase/8/docs/api/java/sql/Statement.html#setQueryTimeout-int-)
 
-* ResultSet:
+* [ResultSet](https://github.com/mhewedy/spwrap/blob/master/src/main/java/spwrap/annotations/Props.java#L143):
  2. [Fetch Direction](https://docs.oracle.com/javase/8/docs/api/java/sql/Statement.html#setFetchDirection-int-)
  3. [Fetch Size](https://docs.oracle.com/javase/8/docs/api/java/sql/Statement.html#setFetchSize-int-)
  4. [Max Field Size](https://docs.oracle.com/javase/8/docs/api/java/sql/Statement.html#setMaxFieldSize-int-)
