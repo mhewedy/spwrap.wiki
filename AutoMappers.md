@@ -50,3 +50,15 @@ In case of `spring-jdbc`, `spwrap` uses `BeanPropertyRowMapper` to map multi-col
 And in case of `commons-dbutils`, `spwrap` uses `GenerousBeanProcessor` to map to map multi-column result sets, and just uses `rs.getObject(1)` to map single-column result sets.
 
 Remember, [custom Mappers](https://github.com/mhewedy/spwrap/wiki/Mappers) gives you better performance and more control.
+
+### So, When to use `AutoMapper`s?
+
+I recommend using the `AutoMapper`s if you have a Result set of 1 column for example:
+```java
+@AutoMapper
+@StoredProc("list_customer_names")
+List<String> listCustomerNames();
+```
+this is because you cannot make String implement `ResultSetMapper`, so you have no option but create a custom class that implements the `ResultSetMapper` and feed it via `@Mapper(MyCustomStringListMapper.class)`.
+
+*Use [`@Scalar`](https://github.com/mhewedy/spwrap/wiki/Scalar) when you have a single output parameter and `@AutoMapper` when you have a single-column result set.*
