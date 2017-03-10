@@ -1,7 +1,7 @@
 * [Introduction] (https://github.com/mhewedy/spwrap/blob/master/README.md)
 * [What is and What is not](https://github.com/mhewedy/spwrap/wiki/What-is-and-What-is-not)
 * [Mappers](https://github.com/mhewedy/spwrap/wiki/Mappers)
- * [Scalars](Scalar)
+ * [Scalar](Scalar)
  * [AutoMappers](https://github.com/mhewedy/spwrap/wiki/AutoMappers)
 * [Using with Spring Boot and other DI](https://github.com/mhewedy/spwrap/wiki/Using-with-Spring-Boot-and-other-DI)
 * [Configurations] (https://github.com/mhewedy/spwrap/wiki/Configurations)
