@@ -10,13 +10,13 @@ These configurations include:
  3. [Transaction Isolation](https://docs.oracle.com/javase/8/docs/api/java/sql/Connection.html#setTransactionIsolation-int-)
 
 * Statement:
+ 6. [Query Timeout](https://docs.oracle.com/javase/8/docs/api/java/sql/Statement.html#setQueryTimeout-int-)
+
+* ResultSet:
  2. [Fetch Direction](https://docs.oracle.com/javase/8/docs/api/java/sql/Statement.html#setFetchDirection-int-)
  3. [Fetch Size](https://docs.oracle.com/javase/8/docs/api/java/sql/Statement.html#setFetchSize-int-)
  4. [Max Field Size](https://docs.oracle.com/javase/8/docs/api/java/sql/Statement.html#setMaxFieldSize-int-)
  5. [Max Rows](https://docs.oracle.com/javase/8/docs/api/java/sql/Statement.html#setMaxRows-int-)
- 6. [Query Timeout](https://docs.oracle.com/javase/8/docs/api/java/sql/Statement.html#setQueryTimeout-int-)
-
-* ResultSet:
  3. [ResultSet Type](https://docs.oracle.com/javase/8/docs/api/java/sql/Connection.html#prepareCall-java.lang.String-int-int-int-)
  4. [ResultSet Concurrency](https://docs.oracle.com/javase/8/docs/api/java/sql/Connection.html#prepareCall-java.lang.String-int-int-int-)
  5. [ResultSet Holdability](https://docs.oracle.com/javase/8/docs/api/java/sql/Connection.html#prepareCall-java.lang.String-int-int-int-)
