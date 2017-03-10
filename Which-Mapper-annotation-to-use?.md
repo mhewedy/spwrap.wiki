@@ -1,4 +1,4 @@
-`spwrap` come with 3 types of Mapper annotations [`@Mapper`](https://github.com/mhewedy/spwrap/wiki/Mappers), [`@Scalar`](https://github.com/mhewedy/spwrap/wiki/Scalar) and [`@AutoMapper`](https://github.com/mhewedy/spwrap/wiki/AutoMappers).
+`spwrap` comes with 3 types of Mapper annotations [`@Mapper`](https://github.com/mhewedy/spwrap/wiki/Mappers), [`@Scalar`](https://github.com/mhewedy/spwrap/wiki/Scalar) and [`@AutoMapper`](https://github.com/mhewedy/spwrap/wiki/AutoMappers).
 
 All the mapping done in spwrap, done via the Mapper interfaces (`ResultSetMapper` and `TypedOutputParamMapper`). 
 
