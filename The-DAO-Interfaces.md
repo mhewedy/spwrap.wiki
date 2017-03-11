@@ -40,5 +40,7 @@ The DAO interface methods can take any number of parameters (*that equals to Sto
  * Object of some type (e.g.: `Customer`, `String`, `Invoice`, etc...), when the output parameters only.
  * `spwrap.Tuple`, when the stored proc has both result set and output parameters.
 
+To obtains the result from the `Tuple` use `myTuple.list()` and `myTuple.object()` to return the result set and the output parameters respectively. (*of course you will need to [map](https://github.com/mhewedy/spwrap/wiki/Mappers) these result set/output parameters*)
+
 >**NOTE**:The DAO interface need each method to be annotated at least with `@StoredProc` annotation, otherwise it will be ignored and when you call it, you will get `null`.
 
