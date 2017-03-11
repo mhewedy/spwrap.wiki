@@ -1,4 +1,5 @@
-* [Introduction] (https://github.com/mhewedy/spwrap/blob/master/README.md)
+* [Home](https://github.com/mhewedy/spwrap/wiki)
+* [README Page] (https://github.com/mhewedy/spwrap/blob/master/README.md)
 * [What is and What is not](https://github.com/mhewedy/spwrap/wiki/What-is-and-What-is-not)
 * [Mappers](https://github.com/mhewedy/spwrap/wiki/Mappers)
  * [Scalar](Scalar)
