@@ -34,7 +34,7 @@ BillingDAO billingDAO = new DAO.Builder(dataSource).build().create(BillingDAO.cl
 
 ### DAO methods
 
-The DAO interface methods can take any number of parameters (*that equals to Stored Proc input parameters*) and can return one of:
+The DAO interface methods can take any number of parameters (*that equals to Stored Proc input parameters each should be annotated by `@Param`*) and can return one of:
  * `void`, when the stored proc has no result set or output parameters.
  * List of some type (e.g.: `List<Customer>`, `List<String>`, `List<Long>`, etc...), when the stored proc has result set only.
  * Object of some type (e.g.: `Customer`, `String`, `Invoice`, etc...), when the output parameters only.
