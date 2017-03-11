@@ -25,10 +25,10 @@ public interface BillingDAO{
 And here's how to create the `DAO` instance to use:
 ```java
 DataSource dataSource = ....
-BillingDAO billingDAO = new DAO.Builder(dataSource).build().create(BillingDAO.class)
+BillingDAO billingDAO = new DAO.Builder(dataSource).build().create(BillingDAO.class);
 ```
 
->**NOTE**: It is very common to cache the Your `DAO`s implementations and reuse them, see how to [accomplish this with spring framework](https://github.com/mhewedy/spwrap/wiki/Using-with-Spring-Boot-and-other-DI).
+>**NOTE**: It is very common to cache the Your `DAO`s instances and reuse them, see how to [accomplish this with spring framework](https://github.com/mhewedy/spwrap/wiki/Using-with-Spring-Boot-and-other-DI).
 
 >**NOTE**:You can read more about [which Mapper to use](https://github.com/mhewedy/spwrap/wiki/Which-Mapper-annotation-to-use%3F)
 
