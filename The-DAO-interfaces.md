@@ -1,4 +1,4 @@
-`DAO` interface is a regular interface you create to contains methods that are mapped to Stored Procedures.
+The `DAO` interface is a regular interface you create to contains methods that are mapped to Stored Procedures.
 
 Commonly you will have multiple `DAO` interfaces for example `CustomerDAO`, `SalesDAO`, `BillingDAO`, etc...
 
