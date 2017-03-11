@@ -6,6 +6,7 @@
  * [AutoMappers](https://github.com/mhewedy/spwrap/wiki/AutoMappers)
  * [Which Mapper annotation to use?](https://github.com/mhewedy/spwrap/wiki/Which-Mapper-annotation-to-use%3F)
 * [Using with Spring Boot and other DI](https://github.com/mhewedy/spwrap/wiki/Using-with-Spring-Boot-and-other-DI)
+* [The DAO Interfaces]https://github.com/mhewedy/spwrap/wiki/The-DAO-Interfaces
 * [Configurations] (https://github.com/mhewedy/spwrap/wiki/Configurations)
 * [Caller Interface](https://github.com/mhewedy/spwrap/wiki/Using-Caller-class)
 * [Configuring JDBC Objects](https://github.com/mhewedy/spwrap/wiki/Configuring-JDBC-Objects)
