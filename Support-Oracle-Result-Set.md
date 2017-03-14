@@ -36,7 +36,7 @@ AS
 ```
 >**NOTE**: Again, the output parameter that will hold the result set (the `rs` in the previous examples) need to come the latest parameter in the parameter list, but just before the status fields (if your stored procedure [choose to have the status fields](https://github.com/mhewedy/spwrap/wiki/Configurations))
 
-Now to call the stored procedure there's nothing special, use the regular way that is illustrated in many places in the wiki page.
+Now to call the stored procedure there's nothing special, use the regular way that is illustrated in many places in the [wiki pages](https://github.com/mhewedy/spwrap/wiki/Mappers).
 
 Example:
 
