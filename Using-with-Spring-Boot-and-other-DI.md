@@ -2,7 +2,7 @@
 
 When use with spring and other DI frameworks, it is suggested to **cache** the DAO interfaces, for example in Spring boot, register the DAO interface as a `Spring Bean`. 
 
-The following code snippet from [demo project of spwrap with spring-boot](https://github.com/mhewedy/spwrap-springboot)
+The following code snippet from [demo project of spwrap with spring-boot](https://github.com/mhewedy/spwrap-examples/tree/master/spring-boot)
 
 ```java
 @Configuration
