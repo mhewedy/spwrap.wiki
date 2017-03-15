@@ -1,1 +1,3 @@
 Like [stored-procedure-proxy](https://github.com/marschall/stored-procedure-proxy/wiki/Transactions), `spwrap` provides no support for transactions, however it should not be that hard to do a simple implementation, but if transaction should be done, it is better to be DB-Level in the stored procedure code itself.
+
+However, `spwrap` allow to pass other parameters to the JDBC Object like `fetch size`, `Transaction isolation`, 'Query Timeout` and more, see this wiki page about [Configuring JDBC Objects](https://github.com/mhewedy/spwrap/wiki/Configuring-JDBC-Objects).
