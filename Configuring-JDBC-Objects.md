@@ -15,7 +15,7 @@ These configurations include:
     2. [Fetch Size](https://docs.oracle.com/javase/8/docs/api/java/sql/Statement.html#setFetchSize-int-)
     3. [Max Field Size](https://docs.oracle.com/javase/8/docs/api/java/sql/Statement.html#setMaxFieldSize-int-)
     4. [Max Rows](https://docs.oracle.com/javase/8/docs/api/java/sql/Statement.html#setMaxRows-int-)
-    5 . [ResultSet Type](https://docs.oracle.com/javase/8/docs/api/java/sql/Connection.html#prepareCall-java.lang.String-int-int-int-)
+    5. [ResultSet Type](https://docs.oracle.com/javase/8/docs/api/java/sql/Connection.html#prepareCall-java.lang.String-int-int-int-)
     6. [ResultSet Concurrency](https://docs.oracle.com/javase/8/docs/api/java/sql/Connection.html#prepareCall-java.lang.String-int-int-int-)
     7. [ResultSet Holdability](https://docs.oracle.com/javase/8/docs/api/java/sql/Connection.html#prepareCall-java.lang.String-int-int-int-)
 
