@@ -13,5 +13,6 @@
 * [Connection Pooling](https://github.com/mhewedy/spwrap/wiki/Connection-Pooling)
 * [Thread Safety](https://github.com/mhewedy/spwrap/wiki/Thread-Safety)
 * [Transactions](https://github.com/mhewedy/spwrap/wiki/Transactions)
+   * [Spring Transactions](https://github.com/mhewedy/spwrap/wiki/Transactions#spring-transactions)
 * [Support Oracle Result Set](https://github.com/mhewedy/spwrap/wiki/Support-Oracle-Result-Set)
 * [Comparison with others](https://github.com/mhewedy/spwrap/wiki/Comparison-with-other-frameworks)
