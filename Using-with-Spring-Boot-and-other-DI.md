@@ -25,3 +25,5 @@ public class Config {
 }
 
 ```
+
+staring from `0.0.18`, calls to `spwrap` DAO methods inside Spring Transactions, will be affected by that transaction, [read more](https://github.com/mhewedy/spwrap/wiki/Transactions#spring-transactions).
