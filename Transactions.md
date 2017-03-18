@@ -20,8 +20,8 @@ public void add2Suppliers(){
 }
 ```
 
-Suppose that, the supplier name column has a unique contraint, then the above code snippet will not cause any changes to the database at all. (the insertion happend by `supplierDAO.insertSupplier(supplierName)` will be rollbacked)
+Suppose that, the supplier name column has a unique constraint, then the above code snippet will not cause any changes to the database at all. (the insertion happened by `supplierDAO.insertSupplier(supplierName)` will be rollbacked)
 
 In version `0.0.17` and earlier, the call to `add2Suppliers` will insert a new row in the database as the result of calling `supplierDAO.insertSupplier(supplierName)`.
 
-For a complete example showing how `spwrap` joining spring transactions, see https://github.com/mhewedy/spwrap-examples/tree/master/spring-boot-transactions-mysql
+For a complete example showing how `spwrap` joining spring transactions, see [spring-boot-transactions example](https://github.com/mhewedy/spwrap-examples/tree/master/spring-boot-transactions-mysql).
