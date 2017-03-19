@@ -27,5 +27,36 @@ In version `0.0.17` and earlier, the call to `add2Suppliers` will insert a new r
 For a complete example showing how `spwrap` joining spring transactions, see [spring-boot-transactions example](https://github.com/mhewedy/spwrap-examples/tree/master/spring-boot-transactions-mysql).
 
 ## EJB Transactions
-from version `0.0.19`, `spwrap` can participates in both Container-managed transactions and Bean-managed transactions.
+Staring from version `0.0.19`, `spwrap` can participates in both Container-managed transactions and Bean-managed transactions.
+
+In the following snippets, `insertSupplier` DAO method inserts supplier into a table that doesn't allow `NULL` in supplier name
+
+CMT example:
+```java
+@TransactionAttribute(TransactionAttributeType.REQUIRED)
+public void insertCoupleOfSuppliers() {
+	supplierDAO.insertSupplier("Abdullah");	       // will rollbacked
+	supplierDAO.insertSupplier("Wael");		// will rollbacked
+	supplierDAO.insertSupplier(null);		// will throws CallException exception
+}
+
+```
+BMT example:
+
+```java
+public void insertCoupleOfSuppliers() throws Exception {
+	UserTransaction utx = context.getUserTransaction();
+	try {
+		utx.begin();
+		supplierDAO.insertSupplier("Abdullah");	       // will rollbacked
+	        supplierDAO.insertSupplier("Wael");		// will rollbacked
+	        supplierDAO.insertSupplier(null);		// will throws CallException exception
+		utx.commit();
+	} catch (Throwable ex) {
+		utx.rollback();
+		throw new Exception(ex.getMessage());
+	}
+}
+```
+
 See This [issue](https://github.com/mhewedy/spwrap/issues/38) for test example.
