@@ -35,9 +35,9 @@ CMT example:
 ```java
 @TransactionAttribute(TransactionAttributeType.REQUIRED)
 public void insertCoupleOfSuppliers() {
-	supplierDAO.insertSupplier("Abdullah");	       // will rollbacked
-	supplierDAO.insertSupplier("Wael");		// will rollbacked
-	supplierDAO.insertSupplier(null);		// will throws CallException exception
+	supplierDAO.insertSupplier("Abdullah");// will rollbacked
+	supplierDAO.insertSupplier("Wael");// will rollbacked
+	supplierDAO.insertSupplier(null);// will throws CallException exception
 }
 
 ```
@@ -48,9 +48,9 @@ public void insertCoupleOfSuppliers() throws Exception {
 	UserTransaction utx = context.getUserTransaction();
 	try {
 		utx.begin();
-		supplierDAO.insertSupplier("Abdullah");	       // will rollbacked
-	        supplierDAO.insertSupplier("Wael");		// will rollbacked
-	        supplierDAO.insertSupplier(null);		// will throws CallException exception
+		supplierDAO.insertSupplier("Abdullah");// will rollbacked
+	        supplierDAO.insertSupplier("Wael");// will rollbacked
+	        supplierDAO.insertSupplier(null);// will throws CallException exception
 		utx.commit();
 	} catch (Throwable ex) {
 		utx.rollback();
