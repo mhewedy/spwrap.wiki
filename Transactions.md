@@ -4,7 +4,7 @@ Like [stored-procedure-proxy](https://github.com/marschall/stored-procedure-prox
 
 ## Spring Transactions
 
-Starting with `spwrap` version `0.0.18` if a stored procedure call is a part of Spring framework transaction, then it will participate in the transaction, i.e. affected by the commit/rollback and other properties of it.
+Starting from version `0.0.18` if a stored procedure call is a part of Spring framework transaction, then it will participate in the transaction, i.e. affected by the commit/rollback and other properties of it.
 
 Example:
 ```java
