@@ -37,7 +37,7 @@ List<Customer> listCustomers();
 
 
 ```java
-@Props(connection = @Connection(transactionIsolation = SERIALIZABLE),
+@Props(connection = @Connection(isolation = SERIALIZABLE),
        statement = @Statement(queryTimeout = 1))
 @StoredProc
 List<Customer> listCustomers();
