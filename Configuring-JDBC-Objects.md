@@ -51,7 +51,7 @@ List<Customer> listCustomers();
 ```
 
 ```java
-@Props(connection = @Connection(transactionIsolation = SERIALIZABLE),
+@Props(connection = @Connection(isolation = SERIALIZABLE),
        statement = @Statement(queryTimeout = 1),
        resultSet = @ResultSet(fetchSize = Integer.MIN_VALUE))
 @StoredProc
