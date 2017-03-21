@@ -30,7 +30,7 @@ List<Customer> listCustomers();
 
 ```java
 @Statement(queryTimeout = 1)
-@Connection(transactionIsolation = SERIALIZABLE)
+@Connection(isolation = SERIALIZABLE)
 @StoredProc
 List<Customer> listCustomers();
 ```
