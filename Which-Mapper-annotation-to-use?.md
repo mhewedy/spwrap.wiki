@@ -6,7 +6,7 @@ The point is, all of the 3 annotations allow creating and passing of objects tha
 
 `@Mapper`: let you create manually the Mapper class and pass it for you.   
 
-`@Scalar` and `@AutoMapper`: create and pass the Mapper Object for you, and the difference between the both is `@Scalar` works only if you have Single output parameter, and @`AutoMapper` works if you have a ResultSet.    
+`@Scalar` and `@AutoMapper`: create and pass the Mapper Object for you, and the difference between the both is `@Scalar` works only if you have Single output parameter, and `@AutoMapper` works if you have a ResultSet.    
 
 
 >**NOTE**: You can use only one of the three annotation on a method, you cannot mix between them.
