@@ -26,4 +26,32 @@ public class Config {
 
 ```
 
+The following code snippet from [demo project of spwrap with CDI](https://github.com/mhewedy/spwrap-examples/tree/master/javaee-jaxrs-cdi)
+
+```java
+public class Config {
+
+    //DataSource is defined in the application server
+    @Resource(mappedName = "java:jboss/datasources/TestDS")
+    private DataSource dataSource;
+
+    @Produces
+    @Singleton
+    public DAO dao(){
+        System.out.println("init DAO");
+        return new DAO.Builder(dataSource)
+                .config(new spwrap.Config().useStatusFields(false))
+                .build();
+    }
+
+    @Produces
+    @Singleton
+    public CoffeeDAO coffeeDAO(DAO dao){
+        System.out.println("init CoffeeDAO");
+        return dao.create(CoffeeDAO.class);
+    }
+}
+
+```
+
 staring from `0.0.18`, calls to `spwrap` DAO methods inside Spring Transactions, will be affected by that transaction, [read more](https://github.com/mhewedy/spwrap/wiki/Transactions#spring-transactions).
