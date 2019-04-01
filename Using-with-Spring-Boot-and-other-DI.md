@@ -24,6 +24,19 @@ public class Config {
     }
 }
 
+You can use the spring boot [starter](https://github.com/mhewedy/spwrap-spring-boot-starter)
+
+
+```
+@Configuration
+public class Config {
+
+    /*DAO bean will be defined by the starter */
+    @Bean
+    public CustomerDAO customerDAO(DAO dao){
+        return dao.create(CustomerDAO.class);
+    }
+}
 ```
 
 The following code snippet from [demo project of spwrap with CDI](https://github.com/mhewedy/spwrap-examples/tree/master/javaee-jaxrs-cdi)
