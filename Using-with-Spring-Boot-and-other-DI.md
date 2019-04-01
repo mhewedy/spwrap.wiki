@@ -23,11 +23,11 @@ public class Config {
         return dao.create(CustomerDAO.class);
     }
 }
+```
 
 You can use the spring boot [starter](https://github.com/mhewedy/spwrap-spring-boot-starter)
 
-
-```
+```java
 @Configuration
 public class Config {
 
