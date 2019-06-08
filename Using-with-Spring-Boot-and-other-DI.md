@@ -31,7 +31,9 @@ You can use the spring boot [starter](https://github.com/mhewedy/spwrap-spring-b
 @Configuration
 public class Config {
 
-    /*DAO bean will be defined by the starter */
+    /*DAO bean will be defined by the starter
+     https://github.com/mhewedy/spwrap-spring-boot-starter
+   */
     @Bean
     public CustomerDAO customerDAO(DAO dao){
         return dao.create(CustomerDAO.class);
